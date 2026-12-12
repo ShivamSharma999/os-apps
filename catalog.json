@@ -1,0 +1,75 @@
+{
+  "name": "WebOS Apps",
+  "apps": [
+    {
+      "id": "calculator",
+      "name": "Calculator",
+      "version": "1.0.0",
+      "description": "A simple calculator with keyboard support.",
+      "author": "WebOS",
+      "category": "Utilities",
+      "permissions": [],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA0NCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iOSIgZmlsbD0iIzJkM2E0YSIvPjxyZWN0IHg9IjkiIHk9IjciIHdpZHRoPSIyNiIgaGVpZ2h0PSI5IiByeD0iMiIgZmlsbD0iIzlmZDhmZiIvPjxnIGZpbGw9IiNmZmYiPjxyZWN0IHg9IjkiIHk9IjIwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS41Ii8+PHJlY3QgeD0iMTkiIHk9IjIwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS41Ii8+PHJlY3QgeD0iMjkiIHk9IjIwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS41IiBmaWxsPSIjNjBjZGZmIi8+PHJlY3QgeD0iOSIgeT0iMjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxLjUiLz48cmVjdCB4PSIxOSIgeT0iMjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxLjUiLz48cmVjdCB4PSIyOSIgeT0iMjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxLjUiIGZpbGw9IiM2MGNkZmYiLz48L2c+PC9zdmc+Cg==",
+      "url": "apps/calculator.app",
+      "size": 3088,
+      "sha256": "afb96bf97a0d5d56ca5f657615efa5356200fd8ed305f6d526d4c8f386e9e9c0"
+    },
+    {
+      "id": "md-notes",
+      "name": "Markdown Notes",
+      "version": "1.0.0",
+      "description": "Write notes in Markdown with a live preview. Notes are files in Documents/Notes.",
+      "author": "WebOS",
+      "category": "Productivity",
+      "permissions": [
+        "fs.read:/home/user/Documents",
+        "fs.write:/home/user/Documents"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA0NCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iOSIgZmlsbD0iIzMwYTQ2YyIvPjxyZWN0IHg9IjExIiB5PSI4IiB3aWR0aD0iMjIiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjZmZmIi8+PGcgc3Ryb2tlPSIjMzBhNDZjIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMTYgMTZoMTJNMTYgMjJoMTJNMTYgMjhoNyIvPjwvZz48L3N2Zz4K",
+      "url": "apps/md-notes.app",
+      "size": 4677,
+      "sha256": "981b0f4d498ce775c904c39c686ae439bfd6f187ec1a7ea1c63afc0c332919d7"
+    },
+    {
+      "id": "sketchpad",
+      "name": "Sketchpad",
+      "version": "1.0.0",
+      "description": "Draw with a brush and save pictures to your Pictures folder.",
+      "author": "WebOS",
+      "category": "Creativity",
+      "permissions": [
+        "fs.write:/home/user/Pictures"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA0NCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iOSIgZmlsbD0iI2U1NDg0ZCIvPjxwYXRoIGQ9Ik0xMSAzM2wzLTkgMTQtMTRhMyAzIDAgMCAxIDQuMiAwbC44LjhhMyAzIDAgMCAxIDAgNC4yTDE5IDI5eiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMSAzM2wzLTkgNiA2eiIgZmlsbD0iI2ZmZDE2NiIvPjwvc3ZnPgo=",
+      "url": "apps/sketchpad.app",
+      "size": 3452,
+      "sha256": "f683a4856d546c5ccba7e7dbc6457d9404daf9e543d0b779308427024bf92966"
+    },
+    {
+      "id": "stopwatch",
+      "name": "Stopwatch & Timer",
+      "version": "1.0.0",
+      "description": "A stopwatch with laps, and a countdown timer that beeps.",
+      "author": "WebOS",
+      "category": "Utilities",
+      "permissions": [],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA0NCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iOSIgZmlsbD0iIzdhM2ZkMSIvPjxjaXJjbGUgY3g9IjIyIiBjeT0iMjQiIHI9IjExIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0yMiAyNFYxN00xOCA5aDgiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjIgMjRsNSAzIiBzdHJva2U9IiNmZmQxNjYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+Cg==",
+      "url": "apps/stopwatch.app",
+      "size": 3640,
+      "sha256": "f49df154cf5cc073e093fed8eda8c5e50396eb907eabb91ee9da7db20aca17f3"
+    },
+    {
+      "id": "todo",
+      "name": "To-do",
+      "version": "1.0.0",
+      "description": "Keep a list of tasks. They are remembered between sessions.",
+      "author": "WebOS",
+      "category": "Productivity",
+      "permissions": [],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA0NCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iOSIgZmlsbD0iIzFmNmZlYiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMCAxNWwzIDMgNS02Ii8+PHBhdGggZD0iTTEwIDI5bDMgMyA1LTYiLz48cGF0aCBkPSJNMjQgMTZoMTBNMjQgMzBoMTAiLz48L2c+PC9zdmc+Cg==",
+      "url": "apps/todo.app",
+      "size": 3068,
+      "sha256": "ba4851503431df824c9ebc4dfdb3831eaa6c9485fa2edb8b76dbfbf576c2823b"
+    }
+  ]
+}
