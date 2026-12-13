@@ -29,7 +29,7 @@ ID = re.compile(r"^[a-z0-9][a-z0-9-]{1,31}$")
 VERSION = re.compile(r"^\d{1,4}\.\d{1,4}\.\d{1,4}$")
 ICON_KEY = re.compile(r"^[a-z][a-z0-9_]{0,30}$")
 IMAGE_FILE = re.compile(r"\.(svg|png|jpe?g|webp|gif)$", re.I)
-FLAGS = {"network", "apps.list", "apps.launch"}
+FLAGS = {"network", "apps.list", "apps.launch", "notifications"}
 FS_PERMISSIONS = {"fs.read", "fs.write"}
 MIME = {"svg": "image/svg+xml", "png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg", "webp": "image/webp", "gif": "image/gif"}
 

@@ -34,7 +34,7 @@ To **update** your app, replace the same file with a package that has a higher `
 | `name`, `version` | `version` looks like `1.0.0`. |
 | `category` | `Utilities`, `Productivity`, `Creativity`, `Games`, `Developer` or `Other`. |
 | `icon` | A built-in icon name, or an `.svg`/`.png`/`.jpg`/`.webp`/`.gif` file in the package. |
-| `permissions` | `network`, `apps.list`, `apps.launch`, `fs.read:<folder>`, `fs.write:<folder>` (folders under `/home/user` or `/tmp` only). People see these and choose what to allow before installing. |
+| `permissions` | `network`, `apps.list`, `apps.launch`, `notifications`, `fs.read:<folder>`, `fs.write:<folder>` (folders under `/home/user` or `/tmp` only). People see these and choose what to allow before installing. |
 
 Limits: 25 MB per `.app`, 500 files, 50 MB unpacked (20 MB per file). Paths in the package must be relative, without `..`.
 
